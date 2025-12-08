@@ -1,19 +1,11 @@
  import './App.css'
-
-
- function Title(){
-  return (
-    <button>Click me</button>
-  );
- }
+ import ProductTab from './productTab.jsx';
 function App() {
 return (
-<div>
-  <h1>MY app</h1>
-
-  <Title/>
-</div>
+<>
+ <ProductTab/>
+</>
 );
 }
 
-export default App
+export default App;
