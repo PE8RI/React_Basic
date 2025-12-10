@@ -1,11 +1,19 @@
-import './product.css'
-export default function Product({title,price=30000,features}){
-  
+import './product.css';
+import Price from './price.jsx';
+export default function Product({title,idx}){
+  let oldPrices=[6.78,7.89,200,100];
+  let newPrices=[5.67,6.78,180,90];
+  const features = [
+    "High Performance",
+    "Light Weight",
+    "Long Battery Life",
+    "Water Resistant",
+  ];
   return(
     <div className="Product">
-    <h3>{title}</h3>
-    <h5>Price:{price}</h5>
-    <ul>{features.map((feature)=><li>{feature}</li>)}</ul>
+     <h4>{title}</h4>
+     <p>{features[idx]}</p>
+     <Price oldPrice={oldPrices[idx]} newPrice={newPrices[idx]}/>
     </div>
     );
 }

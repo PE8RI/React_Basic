@@ -1,18 +1,18 @@
 import Product from './product.jsx';
-export default function ProductTab(){
-  const features = [
-    "High Performance",
-    "Light Weight",
-    "Long Battery Life",
-    "Water Resistant",
-    "Fast Charging"
-  ];
+export default function ProductTab(title){
+  let styles={
+    display:"flex",
+    flexWrap:"wrap",
+    justifyContent:"center",
+    alighnItems:"center"
+  }
   return(
-    <>
-    <Product title="iphone" price={50000} features={features}/>
-    <Product title="samsung" price={60000} features={features}/>
-    <Product title="Nothing" features={features}/>
-    </>
+    <div style={styles}>
+    <Product title='Earbuds' idx={0}/>
+    <Product title="Apple Pencil" idx={1}/>
+    <Product title="iphone" idx={2}/>
+    <Product title="Xbox" idx={3}/>
+    </div>
   );
 
 }
